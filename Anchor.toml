@@ -17,3 +17,96 @@ wallet = "~/.config/solana/id.json"
 
 [scripts]
 test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+
+[test.validator]
+[[test.genesis]]
+address = "BKck65TgoKRokMjQM3datB9oRwJ8rAj2jxPXvHXUvcL6"
+program = "/home/prakash/hello_zk/artifacts/arcium_program_0.3.0.so"
+
+[[test.validator.account]]
+address = "FHriyvoZotYiFnbUzKFjzRSb2NiaC8RPWY7jtKuKhg65"
+filename = "artifacts/arcium_clock.json"
+
+[[test.validator.account]]
+address = "7MGSS4iKNM4sVib7bDZDJhVqB6EcchPwVnTKenCY1jt3"
+filename = "artifacts/arcium_fee_pool.json"
+
+[[test.validator.account]]
+address = "BoVUVSJAhob2cvM5z4JZTdS6VWRSznh3bbzQD1TFjvDP"
+filename = "artifacts/arx_mint.json"
+
+[[test.validator.account]]
+address = "5NpeRLioZMTEZ6pcAtCvH3LQ9RaYmBBSu48Y4EXmkuXg"
+filename = "artifacts/wallet_acc_5Npe_kuXg.json"
+
+[[test.validator.account]]
+address = "H59dfjp8ku99th94TdHBXPkGsHG12SagTmCZWP2iQ362"
+filename = "artifacts/arx_ata_5Npe_kuXg.json"
+
+[[test.validator.account]]
+address = "DsruzC3fQ6BCqijEuGPWeyBVNnpvRSfVf1eEp7AMUXsp"
+filename = "artifacts/wallet_acc_Dsru_UXsp.json"
+
+[[test.validator.account]]
+address = "CLX6SHKVzGtvb8UV9gGYU27UWBgZVjTW8KPJxpCEwav5"
+filename = "artifacts/wallet_acc_callback_CLX6_wav5.json"
+
+[[test.validator.account]]
+address = "4Tkt8SMUZsvCUb3CDmGCcohrLq9uztKDyhQHy3Rk4QNR"
+filename = "artifacts/arx_ata_Dsru_UXsp.json"
+
+[[test.validator.account]]
+address = "6PCTBLvcXmxTS1GJ15Cwy9GE6DqaQ7D3WKKKnRw6j7HX"
+filename = "artifacts/operator_acc_Dsru_UXsp.json"
+
+[[test.validator.account]]
+address = "ELoRR19zrps1G3UYKcAxr7LKbw3kbqkVUXVY9dETMWN7"
+filename = "artifacts/arx_node_Dsru_UXsp.json"
+
+[[test.validator.account]]
+address = "CtyLBuZfbHPYgwEnoUUa7qNPTKHY1M1JJ4FNiVvWqGkP"
+filename = "artifacts/wallet_acc_CtyL_qGkP.json"
+
+[[test.validator.account]]
+address = "65tPjz9a7E66gmR2CB6iNibnTTaVKQUiiCs5SbZyht7V"
+filename = "artifacts/wallet_acc_callback_65tP_ht7V.json"
+
+[[test.validator.account]]
+address = "9JB3r4tWJqHT6VKmjJXccYZrtubBzGqkDcPzWfukBP7A"
+filename = "artifacts/arx_ata_CtyL_qGkP.json"
+
+[[test.validator.account]]
+address = "3DGqLTKhTqwnb5WRS5XPA4mqxQ7auqtSqRhcseBYLhEX"
+filename = "artifacts/operator_acc_CtyL_qGkP.json"
+
+[[test.validator.account]]
+address = "XdfSwb8ZajhN7CerfBSJVhyfx5fyLtv34QVKSRgMFA9"
+filename = "artifacts/arx_node_CtyL_qGkP.json"
+
+[[test.validator.account]]
+address = "GgSqqAyH7AVY3Umcv8NvncrjFaNJuQLmxzxFxPoPW2Yd"
+filename = "artifacts/cluster_acc_0.json"
+
+[[test.validator.account]]
+address = "2V8jHvFABucpW7kXJwxJCd5rm8xuSU3wp3Kw8wcYWMdq"
+filename = "artifacts/add_together_raw_circuit_0.json"
+
+[[test.validator.account]]
+address = "GJL6wGXLFEDhtEP1SxJ6p6xgBhALmMApJyzVFXvYKJCo"
+filename = "artifacts/mxe_keygen_comp_def.json"
+
+[[test.validator.account]]
+address = "7VYx8dTj84oBaPTkwfvX3tW1jAJ3GhFJAds4nmGjv3mw"
+filename = "artifacts/mxe_keygen_comp.json"
+
+[[test.validator.account]]
+address = "ADGkSw3ZYsWD9vzRam3ekqUYTSYEPf4JUQZ2xaU2DYRg"
+filename = "artifacts/mxe_acc.json"
+
+[[test.validator.account]]
+address = "HTXeBXa69eoop4DH7zBkhcg3XeH99Qi7uLguMQkTZoud"
+filename = "artifacts/mempool_acc.json"
+
+[[test.validator.account]]
+address = "Fgmvw7GgoShv77M5ZX5e4QnBqYXtTvng6xLpdCQRL6Mx"
+filename = "artifacts/executing_pool_acc.json"
